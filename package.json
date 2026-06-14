@@ -1,0 +1,23 @@
+{
+  "name": "openscreenstudio",
+  "private": true,
+  "description": "Modern open-source alternative to Screen Studio",
+  "scripts": {
+    "dev": "pnpm --filter @openscreenstudio/desktop dev",
+    "build": "pnpm --filter @openscreenstudio/desktop build",
+    "preview": "pnpm --filter @openscreenstudio/desktop preview",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,json,css,md}\"",
+    "clean": "pnpm -r exec rm -rf node_modules dist .turbo",
+    "tauri": "pnpm --filter @openscreenstudio/desktop tauri"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

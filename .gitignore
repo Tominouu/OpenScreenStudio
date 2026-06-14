@@ -1,0 +1,16 @@
+node_modules/
+dist/
+target/
+.turbo/
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.pdb
+*.swp
+*.swo
+*~
+*.orig
+*.recordings
+*.exports
